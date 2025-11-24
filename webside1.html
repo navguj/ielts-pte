@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Navigator Education — IELTS &amp; PTE Coaching (Gandhinagar)</title>
+  <meta name="description" content="Navigator Education | 20 years trusted IELTS & PTE coaching in Gandhinagar. Fast-track batches, 1-to-1 training, visa guidance." />
+
+  <!-- Basic styling (self-contained) -->
+  <style>
+    :root{
+      --accent:#0b6bfb;
+      --muted:#6b7280;
+      --card:#ffffff;
+      --bg:#f7f9fc;
+      --radius:12px;
+      --max-width:1100px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    html,body{height:100%;margin:0;background:var(--bg);color:#0f172a}
+    .container{max-width:var(--max-width);margin:28px auto;padding:24px}
+
+    /* Header / Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center}
+    @media (max-width:880px){.hero{grid-template-columns:1fr;}}
+
+    .hero-card{background:linear-gradient(180deg, rgba(255,255,255,0.8), rgba(255,255,255,0.95));border-radius:18px;padding:28px;box-shadow:0 6px 22px rgba(8,15,40,0.06)}
+
+    h1{font-size:28px;margin:0 0 8px}
+    h2{font-size:18px;color:var(--muted);margin:0 0 18px}
+
+    .badge{display:inline-block;background:#eef2ff;color:#0b5cff;padding:6px 10px;border-radius:999px;font-weight:600;margin-bottom:12px}
+
+    /* Form */
+    form{display:flex;flex-direction:column;gap:12px}
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    @media (max-width:520px){.form-row{grid-template-columns:1fr}}
+
+    label{font-size:13px;color:var(--muted);display:block}
+    input[type=text], input[type=tel], select{width:100%;padding:12px;border-radius:10px;border:1px solid #e6e9ef;font-size:15px}
+    textarea{min-height:90px;padding:12px;border-radius:10px;border:1px solid #e6e9ef}
+
+    .primary-btn{background:var(--accent);color:white;padding:12px 16px;border:none;border-radius:10px;font-weight:700;cursor:pointer}
+    .secondary-btn{background:transparent;border:2px solid var(--accent);color:var(--accent);padding:10px 14px;border-radius:10px;cursor:pointer}
+
+    .muted-small{font-size:13px;color:var(--muted)}
+
+    /* Features */
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+    @media (max-width:880px){.features{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:520px){.features{grid-template-columns:1fr}}
+    .feature-card{background:var(--card);padding:14px;border-radius:12px;box-shadow:0 4px 18px rgba(10,20,60,0.04)}
+
+    /* Trust */
+    .trust{display:flex;gap:12px;align-items:center;margin-top:18px}
+    .trust img{height:46px;border-radius:8px}
+
+    /* Testimonials */
+    .testimonials{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+    @media (max-width:760px){.testimonials{grid-template-columns:1fr}}
+    .testimonial{background:white;padding:14px;border-radius:12px;box-shadow:0 6px 20px rgba(9,18,52,0.04)}
+    .score{font-weight:800;color:#063e8d}
+
+    footer{margin-top:28px;padding:18px 6px;font-size:13px;color:var(--muted);text-align:center}
+
+    /* Small utilities */
+    .pill{display:inline-block;background:#f1f5f9;padding:8px 10px;border-radius:999px;font-size:13px;color:#0f172a}
+    .flex{display:flex;gap:10px;align-items:center}
+  </style>
+</head>
+<body>
+  <main class="container">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <div class="hero-card">
+          <span class="badge">Trusted since 2006</span>
+          <h1>IELTS &amp; PTE Coaching — Navigator Education</h1>
+          <h2>Personalised 1‑to‑1 training • Fast‑track batches (10 / 20 / 30 days) • Visa guidance after score</h2>
+
+          <p class="muted-small">Only for students serious about taking IELTS or PTE in the next 30–60 days. Limited seats per batch.</p>
+
+          <div class="features" aria-hidden="true">
+            <div class="feature-card">
+              <strong>1-to-1 Sessions</strong>
+              <div class="muted-small">Personal attention, faster improvements</div>
+            </div>
+            <div class="feature-card">
+              <strong>Mock Tests &amp; Feedback</strong>
+              <div class="muted-small">Weekly mocks with detailed corrections</div>
+            </div>
+            <div class="feature-card">
+              <strong>Visa Guidance</strong>
+              <div class="muted-small">Study-abroad support after scoring</div>
+            </div>
+          </div>
+
+          <div style="margin-top:18px" class="flex">
+            <button class="primary-btn" onclick="document.getElementById('lead-form').scrollIntoView({behavior:'smooth'})">Start Your Application</button>
+            <a href="#whatsapp" class="secondary-btn" style="text-decoration:none">Message on WhatsApp</a>
+          </div>
+
+          <div class="trust" style="margin-top:16px">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='40'><rect width='120' height='40' rx='8' fill='%230b6bfb'/><text x='18' y='25' font-family='Arial' font-size='14' fill='white'>1000+ Success</text></svg>" alt="1000+ students"/>
+            <div class="muted-small">1000+ students trained • Real score improvements</div>
+          </div>
+
+        </div>
+
+        <!-- Testimonials -->
+        <div class="testimonials">
+          <div class="testimonial">
+            <div style="display:flex;justify-content:space-between;align-items:center"><strong>Ravi K.</strong><span class="score">7.5</span></div>
+            <div class="muted-small">"Genuine improvement in 20 days — focused speaking practice helped a lot."</div>
+          </div>
+          <div class="testimonial">
+            <div style="display:flex;justify-content:space-between;align-items:center"><strong>Sana P.</strong><span class="score">PTE 79</span></div>
+            <div class="muted-small">"Structured lessons and constant feedback — recommended for serious students."</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- FORM -->
+      <aside class="hero-card" aria-labelledby="formTitle">
+        <h3 id="formTitle">Apply for IELTS / PTE Coaching</h3>
+        <p class="muted-small">Fill details — we call back within business hours. Please provide a WhatsApp number for fastest response.</p>
+
+        <form id="lead-form" onsubmit="return handleSubmit(event)" novalidate>
+          <div class="form-row">
+            <div>
+              <label for="name">Full name</label>
+              <input id="name" name="name" type="text" placeholder="Your full name" required />
+            </div>
+            <div>
+              <label for="phone">WhatsApp number (mandatory)</label>
+              <input id="phone" name="phone" type="tel" inputmode="tel" placeholder="e.g. +919898889989" required />
+            </div>
+          </div>
+
+          <div>
+            <label for="exam">Which exam?</label>
+            <select id="exam" name="exam" required>
+              <option value="">Select</option>
+              <option>IELTS</option>
+              <option>PTE</option>
+              <option>Not Sure</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div>
+              <label for="when">When do you plan to take the test?</label>
+              <select id="when" name="when" required>
+                <option value="">Select</option>
+                <option>Within 30 Days</option>
+                <option>Within 60 Days</option>
+                <option>After 90 Days</option>
+              </select>
+            </div>
+            <div>
+              <label for="mode">Preferred mode</label>
+              <select id="mode" name="mode" required>
+                <option value="">Select</option>
+                <option>Offline (Gandhinagar)</option>
+                <option>Online (Live)</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="study">Are you applying for study abroad (visa)?</label>
+            <select id="study" name="study" required>
+              <option value="">Select</option>
+              <option>Yes</option>
+              <option>No</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="city">City</label>
+            <input id="city" name="city" type="text" placeholder="Your city" required />
+          </div>
+
+          <div>
+            <label for="message">Short message (optional)</label>
+            <textarea id="message" name="message" placeholder="Any specific requirement? e.g. speaking focus, visa guidance"></textarea>
+          </div>
+
+          <!-- hidden utm / source fields (optional) -->
+          <input type="hidden" name="source" value="fb_ad" />
+
+          <div style="display:flex;gap:8px;margin-top:6px;">
+            <button class="primary-btn" type="submit">Submit &amp; Get Your Plan</button>
+            <a id="whatsapp" class="secondary-btn" href="https://wa.me/919879585283?text=I'm%20interested%20in%20IELTS%20PTE%20coaching" target="_blank" rel="noopener">Message on WhatsApp</a>
+          </div>
+
+          <p class="muted-small" style="margin-top:8px">By submitting you agree to be contacted by Navigator Education. We don't share your details.</p>
+        </form>
+      </aside>
+    </section>
+
+    <!-- PROGRAM HIGHLIGHTS -->
+    <section style="margin-top:22px">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px">
+        <h3 style="margin:0">Program Highlights</h3>
+        <div class="pill">Fast-track: 10 / 20 / 30 days</div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+        <div style="background:white;padding:18px;border-radius:12px;box-shadow:0 6px 20px rgba(12,20,40,0.04)">
+          <h4 style="margin-top:0">What you get</h4>
+          <ul>
+            <li>Daily speaking sessions &amp; personalized feedback</li>
+            <li>Weekly mock tests with score tracking</li>
+            <li>Grammar, vocabulary &amp; exam strategy</li>
+            <li>Flexible batch timings — mornings &amp; evenings</li>
+          </ul>
+        </div>
+
+        <div style="background:white;padding:18px;border-radius:12px;box-shadow:0 6px 20px rgba(12,20,40,0.04)">
+          <h4 style="margin-top:0">Who this is for</h4>
+          <ul>
+            <li>Students planning test in next 30–60 days</li>
+            <li>Applicants who need both score &amp; visa guidance</li>
+            <li>Working professionals preferring fast-track coaching</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT TRAINER -->
+    <section style="margin-top:22px;display:flex;gap:18px;align-items:center">
+      <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><rect width='120' height='120' rx='18' fill='%23f1f5f9'/><text x='12' y='70' font-family='Arial' font-size='14' fill='%230f172a'>Trainer</text></svg>" alt="Trainer" style="width:120px;height:120px;border-radius:12px;object-fit:cover" />
+      <div>
+        <h3 style="margin:0">Meet the Trainer — Karishma Joshi</h3>
+        <p class="muted-small">Founder &amp; Internationally certified trainer with 19 years of experience. Specialised in IELTS &amp; PTE preparation and study-abroad guidance.</p>
+        <div style="margin-top:8px" class="flex"><a class="secondary-btn" href="#lead-form" onclick="document.getElementById('lead-form').scrollIntoView({behavior:'smooth'})">Apply Now</a></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section style="margin-top:22px">
+      <h3>FAQs</h3>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:10px">
+        <div style="background:white;padding:12px;border-radius:10px"> <strong>Do you offer fast-track batches?</strong><div class="muted-small">Yes — 10, 20 &amp; 30 day batches.</div></div>
+        <div style="background:white;padding:12px;border-radius:10px"> <strong>Do you provide online classes?</strong><div class="muted-small">Yes — live interactive classes for remote learners.</div></div>
+        <div style="background:white;padding:12px;border-radius:10px"> <strong>Visa support?</strong><div class="muted-small">Yes — post-score visa guidance &amp; documentation help.</div></div>
+      </div>
+    </section>
+
+    <footer>
+      Navigator Education • Gandhinagar • 20 Years Experience • Contact: +91 9879585283
+    </footer>
+
+  </main>
+
+  <!-- Light JS for form handling (replace action with your backend endpoint) -->
+  <script>
+    function validatePhone(value){
+      // basic pattern: allow + and digits, min 9 digits
+      var digits = value.replace(/[^0-9]/g,'');
+      return digits.length >= 9;
+    }
+
+    function handleSubmit(e){
+      e.preventDefault();
+      var form = e.target;
+      var name = form.name.value.trim();
+      var phone = form.phone.value.trim();
+      var exam = form.exam.value;
+      var when = form.when.value;
+      var mode = form.mode.value;
+      var study = form.study.value;
+      var city = form.city.value.trim();
+
+      if(!name || !phone || !exam || !when || !mode || !study || !city){
+        alert('Please complete all required fields.');
+        return false;
+      }
+      if(!validatePhone(phone)){
+        alert('Please enter a valid WhatsApp number including country code (e.g. +919879585283).');
+        return false;
+      }
+
+      // Prepare payload (example). Replace with a real AJAX call to your server or CRM.
+      var payload = {
+        name:name, phone:phone, exam:exam, when:when, mode:mode, study:study, city:city, message:form.message.value
+      };
+
+      // For demo, open WhatsApp with prefilled message if user prefers instant contact
+      var openWhatsApp = confirm('Submit form? Click OK to send your details and get a quick WhatsApp response. Click Cancel to just submit the form.');
+      if(openWhatsApp){
+        var text = encodeURIComponent('Hi Navigator Education, I am ' + name + '. Interested in ' + exam + '. Test in: ' + when + '. City: ' + city + '. My number: ' + phone);
+        window.open('https://wa.me/919879585283?text=' + text, '_blank');
+      }
+
+      // Example fallback: send to server via fetch (replace URL)
+      fetch('https://your-server.example.com/leads', {
+        method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)
+      }).then(function(res){
+        // In production handle errors and show nice UI
+        alert('Thank you! We received your application. We will contact you shortly.');
+        form.reset();
+      }).catch(function(err){
+        console.warn(err);
+        alert('There was a problem submitting the form. We will still try to contact you via WhatsApp.');
+      });
+
+      return false;
+    }
+  </script>
+</body>
+</html>
